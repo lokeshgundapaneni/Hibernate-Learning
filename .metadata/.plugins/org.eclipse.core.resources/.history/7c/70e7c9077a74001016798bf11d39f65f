@@ -1,0 +1,64 @@
+package com.telsuko.model;
+
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "student_lob")
+public class student {
+
+    @Id
+    private int sid;
+
+    private String sname;
+    private String scity;
+
+    @Lob
+    @Column(name = "student_image")
+    private byte[] image;
+
+    @Lob
+    @Column(name = "student_text")
+    private char[] text;
+
+    // Getters & Setters
+    public int getSid() {
+        return sid;
+    }
+    public void setSid(int sid) {
+        this.sid = sid;
+    }
+
+    public String getSname() {
+        return sname;
+    }
+    public void setSname(String sname) {
+        this.sname = sname;
+    }
+
+    public String getScity() {
+        return scity;
+    }
+    public void setScity(String scity) {
+        this.scity = scity;
+    }
+
+    public byte[] getImage() {
+        return image;
+    }
+    public void setImage(byte[] image) {
+        this.image = image;
+    }
+
+    public char[] getText() {
+        return text;
+    }
+    public void setText(char[] text) {
+        this.text = text;
+    }
+
+    // toString() - Don't include image/text to avoid huge output
+    @Override
+    public String toString() {
+        return "student [sid=" + sid + ", sname=" + sname + ", scity=" + scity + "]";
+    }
+}

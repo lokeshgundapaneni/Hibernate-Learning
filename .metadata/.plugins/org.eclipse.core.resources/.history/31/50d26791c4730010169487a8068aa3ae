@@ -1,0 +1,47 @@
+package com.telsuko.model;
+
+import java.util.List;
+
+import jakarta.persistence.CascadeType;
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.OneToOne;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name="question")
+public class AnswerTable {
+	@Id
+	@Column(name="Question_id")
+	private Integer id;
+	
+	private String answer;
+	@OneToOne(cascade=CascadeType.ALL)
+	private List<QuestionTable> questionlist;
+	public Integer getId() {
+		return id;
+	}
+	public void setId(Integer id) {
+		this.id = id;
+	}
+	public String getAnswer() {
+		return answer;
+	}
+	public void setAnswer(String answer) {
+		this.answer = answer;
+	}
+	public List<QuestionTable> getQuestionlist() {
+		return questionlist;
+	}
+	public void setQuestionlist(List<QuestionTable> questionlist) {
+		this.questionlist = questionlist;
+	}
+	@Override
+	public String toString() {
+		return "AnswerTable [id=" + id + ", answer=" + answer + ", questionlist=" + questionlist + "]";
+	}
+	
+	
+	
+}

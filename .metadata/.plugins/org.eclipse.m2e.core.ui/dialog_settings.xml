@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\lokes\eclipse-workspace\hibernate\CacheTwo"/>
+			<item value="C:\Users\lokes\eclipse-workspace\hibernate\hibernateFirst\pom.xml"/>
+			<item value="C:\Users\lokes\eclipse-workspace\hibernate\hibernateFirst"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+		</list>
+		<list key="groupId">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+			<item value="com.telsuko"/>
+			<item value="com.telusko"/>
+			<item value="com.telsuko."/>
+		</list>
+		<list key="name">
+			<item value="HqlDataRetrieval"/>
+			<item value="HibernateLob"/>
+			<item value="HibernateMany2Many"/>
+			<item value="HibernateOne2Many"/>
+			<item value="HibernateOnetoOne"/>
+			<item value="HibernateJavaConfig"/>
+			<item value="Test"/>
+			<item value="LevelTwoCaching"/>
+			<item value="Ehcache"/>
+			<item value="LevelTwoCacheing"/>
+			<item value="HibernateDataRetrival"/>
+			<item value="HibernateSelective"/>
+			<item value="hibernteUpdateDelete"/>
+			<item value="HibernateFirst"/>
+		</list>
+		<list key="artifactId">
+			<item value="HqlDataRetrieval"/>
+			<item value="HibernateLob"/>
+			<item value="HibernateMany2Many"/>
+			<item value="HibernateOne2Many"/>
+			<item value="HibernateOnetoOne"/>
+			<item value="HibernateJavaConfig"/>
+			<item value="Test"/>
+			<item value="LevelTwoCaching"/>
+			<item value="Ehcache"/>
+			<item value="LevelTwoCacheing"/>
+			<item value="HibernateDataRetrival"/>
+			<item value="HibernateSelective"/>
+			<item value="hibernateUpdateDelete"/>
+			<item value="hibernateSecond"/>
+			<item value="HibernateFirst"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>

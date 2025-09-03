@@ -1,0 +1,8 @@
+package com.telsuko.model;
+
+public class Question {
+	
+	private Integer Id;
+	
+	private String Question
+}

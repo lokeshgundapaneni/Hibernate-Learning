@@ -1,0 +1,57 @@
+package com.telsuko.model;
+
+import java.util.Arrays;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Lob;
+
+@Entity
+public class student {
+	@Id
+	private Integer Sid;
+	
+	private String Sname;
+	
+	private String Scity;
+	@Lob
+	private byte[] image;
+	@Lob
+	private char[] text;
+	public Integer getSid() {
+		return Sid;
+	}
+	public void setSid(Integer sid) {
+		Sid = sid;
+	}
+	public String getSname() {
+		return Sname;
+	}
+	public void setSname(String sname) {
+		Sname = sname;
+	}
+	public String getScity() {
+		return Scity;
+	}
+	public void setScity(String scity) {
+		Scity = scity;
+	}
+	public byte[] getImage() {
+		return image;
+	}
+	public void setImage(byte[] image) {
+		this.image = image;
+	}
+	public char[] getText() {
+		return text;
+	}
+	public void setText(char[] text) {
+		this.text = text;
+	}
+	@Override
+	public String toString() {
+		return "student [Sid=" + Sid + ", Sname=" + Sname + ", Scity=" + Scity + ", image=" + Arrays.toString(image)
+				+ ", text=" + Arrays.toString(text) + "]";
+	}
+	
+}

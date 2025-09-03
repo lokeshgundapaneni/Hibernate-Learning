@@ -1,0 +1,5 @@
+package com.telsuko.app;
+
+public class LazyEager {
+
+}

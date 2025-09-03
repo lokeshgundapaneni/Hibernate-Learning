@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ehcache PUBLIC
+    "-//EHCache//DTD Cache Configuration 1.2//EN"
+    "http://ehcache.org/ehcache.dtd">
+
+<ehcache updateCheck="false" monitoring="autodetect" dynamicConfig="true">
+
+    <!-- Default cache configuration -->
+    <defaultCache 
+        maxElementsInMemory="1000"
+        eternal="false"
+        timeToIdleSeconds="300"
+        timeToLiveSeconds="600"
+        overflowToDisk="false"
+        memoryStoreEvictionPolicy="LRU" />
+
+    <!-- Cache configuration for Student entity -->
+    <cache name="com.telsuko.model.Student"
+           maxElementsInMemory="100"
+           eternal="false"
+           timeToIdleSeconds="300"
+           timeToLiveSeconds="600"
+           overflowToDisk="false"
+           memoryStoreEvictionPolicy="LRU" />
+</ehcache>

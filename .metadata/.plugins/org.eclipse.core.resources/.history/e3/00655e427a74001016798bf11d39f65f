@@ -1,0 +1,99 @@
+package com.telsuko.app;
+
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+import java.io.FileReader;
+import java.io.IOException;
+import java.util.HashSet;
+import java.util.Set;
+
+import org.hibernate.HibernateException;
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.Transaction;
+import org.hibernate.cfg.Configuration;
+
+import com.telsuko.model.student;
+
+
+public class LaunchLob {
+
+	public static void main(String[] args) {
+		Configuration config=null;
+		SessionFactory sessionfactory=null;
+		Session session=null;
+		Transaction transaction=null;
+		boolean Flag=false;
+		FileInputStream fs=null;
+		byte image[]=null;
+		FileReader reader=null;
+		char textfile[]=null;
+		
+		config=new Configuration();
+		config.addAnnotatedClass(student.class);
+		sessionfactory = config.buildSessionFactory();
+		session=sessionfactory.openSession();
+		
+		try 
+		{
+			fs=new FileInputStream("C:\\Users\\lokes\\OneDrive\\Pictures\\lokesh.jpg");
+			image=new byte[fs.available()];
+			fs.read(image);
+			
+			File file=new File("\"C:\\Users\\lokes\\OneDrive\\Documents\\SampleText.txt\"");
+			reader=new FileReader(file);
+			textfile=new char[(int)file.length()];
+			reader.read(textfile);
+			
+		} 
+		catch (FileNotFoundException e)
+		{
+			e.printStackTrace();
+		}
+		catch(Exception e)
+		{
+			e.printStackTrace();
+		}
+		student s=new student();
+		s.setSid(1);
+		s.setSname("Bhargavi");
+		s.setScity("kodad");
+		s.setImage(image);
+		s.setText(textfile);
+		
+		try
+		{
+			transaction=session.beginTransaction();
+			session.persist(s);
+			Flag=true;
+		}
+		catch(HibernateException e)
+		{
+			e.printStackTrace();
+		}
+		catch(Exception e)
+		{
+			e.printStackTrace();
+		}
+		finally
+		{
+			if(Flag==true)
+			{
+				transaction.commit();
+			}
+			else
+			{
+				transaction.rollback();
+			}
+			session.close();
+			try {
+				fs.close();
+				reader.close();
+			} catch (IOException e) {
+				e.printStackTrace();
+			}
+			
+		}
+	}
+}
